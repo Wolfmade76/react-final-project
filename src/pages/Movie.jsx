@@ -147,7 +147,7 @@ export default function Movie() {
               <div className="movie__img skeleton"></div>
 
               <div className="movie__title--container">
-                <h3 className="movie__title skeleton"></h3>
+              
               </div>
 
             </div>
@@ -184,7 +184,7 @@ export default function Movie() {
               />
 
               <div className="movie__title--container">
-                <h3 className="movie__title">{movie.Title}</h3>
+                <h3 className="movie__title skeleton">{movie.Title}</h3>
               </div>
 
             </Link>

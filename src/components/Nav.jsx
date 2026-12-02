@@ -1,6 +1,5 @@
 
 import React from 'react'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { Link } from 'react-router-dom'
 import Menu from '../ui/Menu'
 import Search from '../ui/Search'
